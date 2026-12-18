@@ -13,7 +13,7 @@ function decodeEntities(value = '') {
 }
 
 function cellText(html = '') {
-  return decodeEntities(html1
+  return decodeEntities(html
     .replace(/<br\s*\/?\s*>/gi, ' ')
     .replace(/<\/(p|div|li)\s*>/gi, ' ')
     .replace(/<[^>]*>/g, ' '))
@@ -86,3 +86,4 @@ export default async () => {
     });
   }
 };
+
